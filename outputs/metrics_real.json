@@ -1,0 +1,76 @@
+{
+  "task": "PathMNIST binary: colorectal adenocarcinoma epithelium (8) vs normal colon mucosa (6)",
+  "data_source": "PathMNIST / MedMNIST, CC BY 4.0, via Zenodo record 5208230; dataset not redistributed",
+  "model": "original NumPy CNN conv16-pool-conv32-pool-fc96, 8 epochs, flip/transpose/colour augmentation, seed 42",
+  "train_n": 20771,
+  "val": {
+    "n": 2309,
+    "accuracy": 0.9168,
+    "auc": 0.9739,
+    "sensitivity_recall_tumor": 0.933,
+    "specificity_normal": 0.8905,
+    "confusion": {
+      "tp": 1336,
+      "fn_missed_tumor": 96,
+      "tn": 781,
+      "fp_false_alarm": 96
+    }
+  },
+  "test": {
+    "n": 1974,
+    "accuracy": 0.9098,
+    "auc": 0.9747,
+    "sensitivity_recall_tumor": 0.8816,
+    "specificity_normal": 0.9568,
+    "confusion": {
+      "tp": 1087,
+      "fn_missed_tumor": 146,
+      "tn": 709,
+      "fp_false_alarm": 32
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "val_accuracy": 0.7029,
+      "val_auc": 0.7242
+    },
+    {
+      "epoch": 2,
+      "val_accuracy": 0.7964,
+      "val_auc": 0.884
+    },
+    {
+      "epoch": 3,
+      "val_accuracy": 0.8623,
+      "val_auc": 0.9484
+    },
+    {
+      "epoch": 4,
+      "val_accuracy": 0.8987,
+      "val_auc": 0.9586
+    },
+    {
+      "epoch": 5,
+      "val_accuracy": 0.9091,
+      "val_auc": 0.9668
+    },
+    {
+      "epoch": 6,
+      "val_accuracy": 0.9091,
+      "val_auc": 0.9696
+    },
+    {
+      "epoch": 7,
+      "val_accuracy": 0.9004,
+      "val_auc": 0.964
+    },
+    {
+      "epoch": 8,
+      "val_accuracy": 0.9168,
+      "val_auc": 0.9739
+    }
+  ],
+  "disclaimer": "Educational demo \u2014 not for diagnosis. 28x28 research patches, single dataset, no clinical validation.",
+  "train_seconds": 635.0
+}
